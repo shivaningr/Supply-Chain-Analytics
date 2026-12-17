@@ -96,7 +96,7 @@ The dataset contains seven tables representing different aspects of supply chain
 
 | `shipments`       |      5,000 | Shipment records, delivery performance, shipping costs, and delay analysis                |
 
-| **Total**         | **35,722** | **Records across seven tables**                                                           |
+| **Total**         | **34,742** | **Records across seven tables**                                                           |
 
 
 
